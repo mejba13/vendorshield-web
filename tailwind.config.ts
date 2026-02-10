@@ -94,6 +94,10 @@ const config: Config = {
   				'33%': { transform: 'translateY(-6px) rotate(1deg)' },
   				'66%': { transform: 'translateY(-3px) rotate(-0.5deg)' },
   			},
+  			'marquee': {
+  				'0%': { transform: 'translateX(0)' },
+  				'100%': { transform: 'translateX(-50%)' },
+  			},
   		},
   		animation: {
   			'shimmer': 'shimmer 3s ease-in-out infinite',
@@ -105,6 +109,7 @@ const config: Config = {
   			'slide-up': 'slide-up 0.4s ease-out forwards',
   			'fade-in': 'fade-in 0.3s ease-out forwards',
   			'float-gentle': 'float-gentle 8s ease-in-out infinite',
+  			'marquee': 'marquee 25s linear infinite',
   		}
   	}
   },
